@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ClientConfig>
+    <Connection>
+        <Server>app.site.com</Server>
+        <Port>8080</Port>
+        <AutoReconnect>true</AutoReconnect>
+        <ReconnectInterval>5000</ReconnectInterval>
+    </Connection>
+    <Display>
+        <Quality>High</Quality>
+        <FPS>30</FPS>
+        <ShowCursor>true</ShowCursor>
+    </Display>
+    <Security>
+        <Username>default</Username>
+        <Password>passwordishashed</Password>
+        <SavePassword>false</SavePassword>
+    </Security>
+</ClientConfig>
